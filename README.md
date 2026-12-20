@@ -11,4 +11,8 @@ Go GUI (Fyne) CI/CD with binaries in GitHub Releases (задание из `rurew
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 
 ## Реальные запуски Actions
-- Actions: https://github.com/antafre/cicd-go-gui/actions
+- Успешный run (тег v1.0.0): https://github.com/antafre/cicd-go-gui/actions/runs/50594331261
+- Все runs: https://github.com/antafre/cicd-go-gui/actions
+
+## Release
+- v1.0.0: https://github.com/antafre/cicd-go-gui/releases/tag/v1.0.0
