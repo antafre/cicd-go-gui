@@ -1,0 +1,6 @@
+/cicd-go-gui
+/cicd-go-gui-*
+.env
+.idea/
+.vscode/
+*.iml
