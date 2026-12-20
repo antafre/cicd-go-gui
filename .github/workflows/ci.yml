@@ -66,7 +66,7 @@ jobs:
           - os: ubuntu-latest
             artifact: cicd-go-gui-linux-x64
             extra_ldflags: ""
-          - os: macos-14
+          - os: macos-latest
             artifact: cicd-go-gui-macos-arm64
             extra_ldflags: ""
           - os: windows-latest
